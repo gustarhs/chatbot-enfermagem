@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #00b4db 0%, #0083b0 100%);
+    min-height: 100vh;
+    color: #333;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.medical-pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+    z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.medical-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.medical-icon i {
+    font-size: 3.5rem;
+    color: #00b4db;
+    animation: pulse 2s infinite;
+}
+
+.medical-icon .fa-heartbeat {
+    color: #e74c3c;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header p {
+    font-size: 1.3rem;
+    color: #34495e;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.health-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.chatbox {
+    background: rgba(255, 255, 255, 0.98);
+    border-radius: 25px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(20px);
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #00b4db, #0083b0);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+.chat-header i {
+    font-size: 2rem;
+}
+
+.chat-header h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.pulse-indicator {
+    position: absolute;
+    right: 20px;
+    width: 12px;
+    height: 12px;
+    background: #2ecc71;
+    border-radius: 50%;
+    animation: pulse-dot 1.5s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+}
+
+.chat-content {
+    padding: 40px;
+}
+
+.instructions {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 35px;
+    border: 2px solid #00b4db;
+    box-shadow: 0 10px 30px rgba(0, 180, 219, 0.1);
+}
+
+.instruction-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.instruction-header i {
+    font-size: 1.5rem;
+    color: #00b4db;
+}
+
+.instruction-header h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.questions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.question-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #00b4db;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.question-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.question-card i {
+    font-size: 1.5rem;
+    color: #00b4db;
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+
+.question-card p {
+    color: #555;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.voice-controls {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.mic-container {
+    position: relative;
+    display: inline-block;
+}
+
+#voiceBtn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 60px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+    position: relative;
+    z-index: 2;
+}
+
+#voiceBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(231, 76, 60, 0.5);
+}
+
+#voiceBtn:active {
+    transform: translateY(-1px);
+}
+
+#voiceBtn i {
+    font-size: 1.4rem;
+}
+
+.sound-waves {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 3px;
+    z-index: 1;
+}
+
+.wave {
+    width: 3px;
+    height: 20px;
+    background: rgba(231, 76, 60, 0.3);
+    border-radius: 2px;
+    animation: wave-animation 1.5s infinite ease-in-out;
+}
+
+.wave:nth-child(2) { animation-delay: 0.2s; }
+.wave:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes wave-animation {
+    0%, 100% { height: 20px; }
+    50% { height: 40px; }
+}
+
+.response-area {
+    background: linear-gradient(135deg, #f8f9fa, #ffffff);
+    border-radius: 20px;
+    padding: 30px;
+    min-height: 120px;
+    border: 2px dashed #dee2e6;
+    color: #6c757d;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    position: relative;
+    box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.response-area:not(:empty) {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    border-color: #27ae60;
+    color: #2c3e50;
+    border-style: solid;
+}
+
+.response-placeholder {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.response-placeholder i {
+    font-size: 2.5rem;
+    color: #00b4db;
+    opacity: 0.7;
+}
+
+.response-placeholder p {
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+.response-content {
+    text-align: left;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.footer {
+    margin-top: 60px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px 25px 0 0;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.author-info i {
+    color: #00b4db;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.author-info p {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.author-info strong {
+    color: #00b4db;
+}
+
+.author-info span {
+    font-size: 0.95rem;
+    color: #7f8c8d;
+    font-weight: 500;
+}
+
+.medical-symbols {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.medical-symbols i {
+    font-size: 1.5rem;
+    color: #e74c3c;
+    animation: pulse 2s infinite;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .header {
+        padding: 30px 20px;
+    }
+    
+    .header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .medical-icon i {
+        font-size: 2.5rem;
+    }
+    
+    .questions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .chat-content {
+        padding: 25px;
+    }
+    
+    #voiceBtn {
+        padding: 15px 30px;
+        font-size: 1rem;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .author-info {
+        align-items: center;
+        text-align: center;
+    }
+}

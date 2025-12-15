@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente de Enfermagem - Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="medical-pattern"></div>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="medical-icon">
+                    <i class="fas fa-heartbeat"></i>
+                    <i class="fas fa-user-nurse"></i>
+                </div>
+                <h1>Assistente de Enfermagem</h1>
+                <p>Cuidados especializados para recém-nascidos</p>
+                <div class="health-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Informações Confiáveis</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="chatbox">
+            <div class="chat-header">
+                <i class="fas fa-stethoscope"></i>
+                <h2>Consulta Virtual por Voz</h2>
+                <div class="pulse-indicator"></div>
+            </div>
+            
+            <div class="chat-content">
+                <div class="instructions">
+                    <div class="instruction-header">
+                        <i class="fas fa-clipboard-list"></i>
+                        <h3>Perguntas Disponíveis</h3>
+                    </div>
+                    <div class="questions-grid">
+                        <div class="question-card">
+                            <i class="fas fa-baby"></i>
+                            <p>Como a mãe sabe se o bebê está fazendo a pega correta na hora de mamar?</p>
+                        </div>
+                        <div class="question-card">
+                            <i class="fas fa-wind"></i>
+                            <p>Por que é importante fazer o bebê arrotar depois de mamar?</p>
+                        </div>
+                        <div class="question-card">
+                            <i class="fas fa-thermometer-half"></i>
+                            <p>Qual é a temperatura ideal da água para dar banho no recém-nascido?</p>
+                        </div>
+                        <div class="question-card">
+                            <i class="fas fa-bed"></i>
+                            <p>Quanto tempo em média um recém-nascido dorme por dia?</p>
+                        </div>
+                        <div class="question-card">
+                            <i class="fas fa-baby-carriage"></i>
+                            <p>É normal o bebê evacuar várias vezes ao dia quando está só no leite materno?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="voice-controls">
+                    <div class="mic-container">
+                        <button id="voiceBtn" onclick="ouvir()">
+                            <i class="fas fa-microphone"></i>
+                            <span>Iniciar Consulta</span>
+                        </button>
+                        <div class="sound-waves">
+                            <div class="wave"></div>
+                            <div class="wave"></div>
+                            <div class="wave"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="respostaTexto" class="response-area">
+                    <div class="response-placeholder">
+                        <i class="fas fa-comment-medical"></i>
+                        <p>Suas respostas médicas aparecerão aqui...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="author-info">
+                <i class="fas fa-user-graduate"></i>
+                <p>Trabalho desenvolvido por <strong>Gustavo Henrique Rocha Soares</strong></p>
+                <span>Proz Educação</span>
+            </div>
+            <div class="medical-symbols">
+                <i class="fas fa-plus"></i>
+                <i class="fas fa-heartbeat"></i>
+                <i class="fas fa-plus"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
